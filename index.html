@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jornada Digital | A Evolução do Computador</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="hero">
+    <div class="container">
+      <!-- Menu de Navegação -->
+      <nav class="main-nav">
+        <a href="index.html" class="nav-link active">Linha do Tempo</a>
+        <a href="pioneiros.html" class="nav-link">Pioneiros</a>
+        <a href="jogo.html" class="nav-link">Jogo</a>
+      </nav>
+      
+      <span class="badge">História da Tecnologia</span>
+      <h1>A Evolução do Computador</h1>
+      <p>Explore as transformações que moldaram o mundo digital, das válvulas à inteligência artificial.</p>
+    </div>
+  </header>
+  <nav class="main-nav">
+    <a href="index.html" class="nav-link active">Linha do Tempo</a>
+    <a href="pioneiros.html" class="nav-link">Pioneiros da Informática</a>
+  </nav>
+
+  <main class="container">
+    <!-- Filtros de Era -->
+    <nav class="filter-container">
+      <button class="filter-btn active" data-filter="all">Todas as Eras</button>
+      <button class="filter-btn" data-filter="1gen">1ª Geração (Válvulas)</button>
+      <button class="filter-btn" data-filter="2gen">2ª Geração (Transistores)</button>
+      <button class="filter-btn" data-filter="3gen">3ª Geração (Chips)</button>
+      <button class="filter-btn" data-filter="4gen">4ª Geração (Microprocessadores)</button>
+      <button class="filter-btn" data-filter="modern">Era Moderna & IA</button>
+    </nav>
+
+    <!-- Grid de Cards da Linha do Tempo -->
+    <section class="timeline-grid" id="timelineGrid">
+      
+      <article class="card" data-category="1gen">
+        <div class="card-year">1946</div>
+        <div class="card-content">
+          <h3>ENIAC</h3>
+          <span class="tag">1ª Geração</span>
+          <p>O primeiro computador digital eletrônico de grande escala. Usava mais de 17.000 válvulas e pesava cerca de 30 toneladas.</p>
+        </div>
+      </article>
+
+      <article class="card" data-category="2gen">
+        <div class="card-year">1956</div>
+        <div class="card-content">
+          <h3>IBM 7090</h3>
+          <span class="tag">2ª Geração</span>
+          <p>Com a introdução dos transistores, os computadores ficaram exponencialmente menores, mais rápidos e esquentavam menos.</p>
+        </div>
+      </article>
+
+      <article class="card" data-category="3gen">
+        <div class="card-year">1969</div>
+        <div class="card-content">
+          <h3>Apollo Guidance Computer</h3>
+          <span class="tag">3ª Geração</span>
+          <p>Utilizou circuitos integrados para orientar as missões Apollo à Lua. Foi um marco crucial no encolhimento do hardware.</p>
+        </div>
+      </article>
+
+      <article class="card" data-category="4gen">
+        <div class="card-year">1977</div>
+        <div class="card-content">
+          <h3>Apple II & Altair 8800</h3>
+          <span class="tag">4ª Geração</span>
+          <p>A revolução dos computadores pessoais. Pela primeira vez, a tecnologia saía das grandes empresas para entrar nas casas.</p>
+        </div>
+      </article>
+
+      <article class="card" data-category="4gen">
+        <div class="card-year">1981</div>
+        <div class="card-content">
+          <h3>IBM Personal Computer</h3>
+          <span class="tag">4ª Geração</span>
+          <p>Padronizou o termo "PC" e estabeleceu a arquitetura x86 que influenciou os computadores de mesa por décadas.</p>
+        </div>
+      </article>
+
+      <article class="card" data-category="modern">
+        <div class="card-year">2007 - Hoje</div>
+        <div class="card-content">
+          <h3>Smartphones, Nuvem e IA</h3>
+          <span class="tag">Era Moderna</span>
+          <p>Potência computacional bilhões de vezes superior ao ENIAC na palma da mão, conectada a servidores globais e algoritmos generativos.</p>
+        </div>
+      </article>
+
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 Projeto Evolução dos Computadores - Pedro Vidal. </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

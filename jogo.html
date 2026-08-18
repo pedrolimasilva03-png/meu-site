@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Desafio Jogo da Velha | Jornada Digital</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="hero">
+    <div class="container">
+      <nav class="main-nav">
+        <a href="index.html" class="nav-link">Linha do Tempo</a>
+        <a href="pioneiros.html" class="nav-link">Pioneiros</a>
+        <a href="jogo.html" class="nav-link active">Jogo</a>
+      </nav>
+      <span class="badge">Desafio de IA</span>
+      <h1>Jogo da Velha</h1>
+      <p>Tente vencer a Inteligência Artificial. Mas cuidado: perder traz consequências educacionais!</p>
+    </div>
+  </header>
+
+  <main class="container game-container">
+    <div class="status-msg" id="statusMsg">Sua vez (Você é o X)</div>
+    
+    <div class="board" id="board">
+      <div class="cell" data-index="0"></div>
+      <div class="cell" data-index="1"></div>
+      <div class="cell" data-index="2"></div>
+      <div class="cell" data-index="3"></div>
+      <div class="cell" data-index="4"></div>
+      <div class="cell" data-index="5"></div>
+      <div class="cell" data-index="6"></div>
+      <div class="cell" data-index="7"></div>
+      <div class="cell" data-index="8"></div>
+    </div>
+
+    <button id="restartBtn" class="filter-btn" style="margin-top: 20px;">Reiniciar Jogo</button>
+  </main>
+
+  <!-- Modal / Pop-up de Punição por Perder -->
+  <div class="modal-overlay" id="lossModal">
+    <div class="modal-content">
+      <h2>PUNIÇÃO APLICADA!</h2>
+      <p>Receba o conhecimento: por perder, sua punição é ler todo o artigo da Wikipedia! EM INGLÊS! Prepare o dicionário bilíngue.</p>
+      <button id="punishBtn" class="punish-btn">Ir para a Wikipedia agora</button>
+    </div>
+  </div>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 Projeto Evolução dos Computadores - Pedro Vidal  </p>
+    </div>
+  </footer>
+
+  <script src="script-jogo.js"></script>
+</body>
+</html>
